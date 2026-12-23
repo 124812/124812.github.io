@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A daily IB Mathematics AA SL study plan, with weekly review and a preview of statistics, probability, and calculus.">
+<title>IB Math AA SL Study Plan</title>
+<style>
+:root{color-scheme:light;--ink:#152440;--muted:#53617b;--blue:#214fd0;--blue-dark:#193aa1;--surface:#fff;--page:#f1f5fb;--line:#d9e3f2;--navy:#112047;--green:#14654e;--mint:#daf4eb;--orange:#9c4318;--amber:#fff0d8;--soft:#ebf1ff;--radius:18px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.55 "Inter",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input,textarea,select{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+button{cursor:pointer}
+button:disabled{cursor:default;opacity:.45}
+a{color:var(--blue-dark);text-underline-offset:3px}
+:focus-visible{outline:3px solid #5675ec;outline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.18;letter-spacing:-.035em}
+small,.quiet{color:var(--muted)}
+[hidden]{display:none!important}
+.top{background:var(--navy);color:white}
+.top-inner{max-width:1440px;margin:auto;padding:17px 38px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700}
+.brand-mark{display:grid;place-items:center;background:#b9c9ff;color:#112047;width:35px;height:35px;border-radius:10px;font:italic 700 20px Georgia,serif}
+.top nav{display:flex;gap:5px;flex-wrap:wrap}
+.nav-button{color:#dde7ff;border:0;background:transparent;padding:8px 12px;border-radius:8px;font-weight:650;font-size:.9rem;white-space:nowrap}
+.nav-button[aria-current=page],.nav-button:hover{background:#294071;color:white}
+.shell{display:grid;grid-template-columns:295px minmax(0,1fr);gap:25px;max-width:1440px;margin:auto;padding:24px 38px 44px;align-items:start}
+.sidebar{position:sticky;top:16px;display:grid;gap:16px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.sidebar h2{font-size:1.12rem}
+.sub{font-size:.875rem;color:var(--muted);margin-top:5px}
+.calendar-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:17px 0 12px}
+.month-button{padding:5px 8px;border:1px solid var(--line);background:white;color:var(--blue-dark);border-radius:7px;font-size:.875rem}
+.month-button[aria-pressed=true]{background:var(--soft);border-color:#a9bcfa;font-weight:700}
+.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}
+.weekday{color:var(--muted);font-size:.78rem;font-weight:650}
+.date-button{position:relative;aspect-ratio:1;display:grid;place-items:center;background:#f3f6fc;color:var(--ink);border:1px solid transparent;border-radius:8px;padding:0;font-size:.875rem;font-weight:650}
+.date-button:hover{border-color:#98abec}
+.date-button[aria-current=date]{outline:1px solid var(--blue);outline-offset:0}
+.date-button[data-done=true]{background:var(--mint);color:var(--green)}
+.date-button[data-exam=true]::after{position:absolute;content:"";bottom:3px;width:4px;height:4px;border-radius:100%;background:#be6819}
+.date-button[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}
+.date-button[aria-pressed=true][data-exam=true]::after{background:#ffd4a2}
+.legend{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:.78rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.key{width:8px;height:8px;border-radius:50%;background:#e69445}
+.key.done{background:#46a98d}
+.sidebar-progress{display:grid;gap:11px}
+.progress-label{display:flex;align-items:baseline;justify-content:space-between;gap:7px;font-size:.875rem}
+.progress-label strong{font-size:1.5rem;line-height:1;color:var(--blue-dark);letter-spacing:-.03em}
+progress{width:100%;appearance:none;height:9px;border:0;border-radius:30px;overflow:hidden;background:#e7edf8}
+progress::-webkit-progress-bar{background:#e7edf8}
+progress::-webkit-progress-value{background:var(--blue);border-radius:30px}
+progress::-moz-progress-bar{background:var(--blue)}
+.sidebar .plain{justify-self:start}
+main{min-width:0}
+.view{display:grid;gap:18px}
+.hero{color:#fff;background:linear-gradient(106deg,#13264e,#193a88);position:relative;isolation:isolate;overflow:hidden;border-radius:21px;padding:31px;display:grid;gap:18px}
+.hero::after{content:"";position:absolute;z-index:-1;inset:0 0 0 52%;opacity:.22;mask-image:linear-gradient(90deg,transparent,#000 65%);background-image:linear-gradient(transparent 95%,#a9c5ff 95%),linear-gradient(90deg,transparent 95%,#a9c5ff 95%);background-size:29px 29px;pointer-events:none}
+.hero h1{font-size:clamp(2rem,4.3vw,3.75rem);color:#fff;max-width:24ch}
+.eyebrow{color:#c0d0ff;font-size:.875rem;font-weight:700;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.hero p{color:#e1e9ff;max-width:63ch}
+.hero .buttons{margin-top:2px}
+.buttons{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid transparent;border-radius:9px;padding:8px 13px;font-size:.9rem;font-weight:700;text-decoration:none;min-height:39px;line-height:1.25;background:var(--blue);color:#fff}
+.button:hover{background:var(--blue-dark)}
+.button.secondary{border-color:var(--line);background:#fff;color:var(--blue-dark)}
+.button.secondary:hover{background:var(--soft)}
+.button.inverted{background:#fff;color:#152b6c}
+.button.inverted:hover{background:#d9e5ff}
+.button.light-outline{background:#294889;color:white;border-color:#5c78ae}
+.button.light-outline:hover{background:#31549e}
+.plain{background:none;border:0;color:var(--blue-dark);padding:0;font-size:.875rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.schedule{display:flex;flex-wrap:wrap;column-gap:16px;row-gap:8px;align-items:center;padding:13px 17px;color:var(--muted);font-size:.9rem}
+.schedule strong{color:var(--ink)}
+.section-title{font-size:1.3rem;margin:0 0 10px}
+.lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.lesson{min-width:0;display:flex;flex-direction:column;gap:12px;padding:20px;position:relative}
+.lesson h2{font-size:1.42rem}
+.lesson .study{color:var(--muted)}
+.lesson .complete{margin-top:auto;align-self:start}
+.pill{width:max-content;max-width:100%;display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;background:var(--soft);color:var(--blue-dark);font-size:.8rem;font-weight:700}
+.pill.done{background:var(--mint);color:var(--green)}
+.pill.exam{background:var(--amber);color:var(--orange)}
+.lesson details{background:#f6f8fe;border:1px solid #e3eafa;border-radius:11px;padding:11px 12px}
+details summary{cursor:pointer;font-weight:700;color:#183567;font-size:.92rem}
+details[open] summary{margin-bottom:8px}
+details p+p{margin-top:7px}
+.practice-item{margin-top:7px}
+.practice-item p{margin-bottom:8px}
+.answer{border-left:3px solid #5f83e0;padding:7px 0 7px 10px;margin-top:8px;white-space:normal}
+.complete[aria-pressed=true]{background:var(--mint);border-color:#a2d5c9;color:var(--green)}
+.assignment h2,.exam-card h2{font-size:1.45rem;margin:6px 0 7px}
+.assignment p,.exam-card p{margin:0 0 10px}
+.exam-card{border-color:#ead1ab;background:#fffdf9}
+.exam-parts{margin:12px 0;padding:0;list-style:none;display:grid;gap:8px}
+.exam-parts li{background:white;border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+.exam-parts a{font-weight:700}
+.exam-parts small{display:block}
+.score-form{display:flex;align-items:end;gap:9px;flex-wrap:wrap;margin-top:11px}
+.score-form label{display:grid;gap:3px}
+.score-form input{width:110px}
+.exam-grid{display:grid;gap:12px}
+.phase-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.phase-heading h2{font-size:1.22rem}
+.phase-days{display:grid;gap:6px;margin-top:12px}
+.phase-day{width:100%;text-align:left;border:1px solid var(--line);border-radius:9px;background:#f8faff;color:var(--ink);padding:8px 10px;display:grid;grid-template-columns:83px 1fr auto;align-items:center;gap:8px}
+.phase-day:hover{background:#ebf1ff}
+.phase-day strong{color:var(--blue-dark);font-size:.875rem}
+.phase-day small{font-size:.8rem;text-align:right}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 15px;margin:12px 0}
+label{font-size:.9rem;font-weight:650;color:var(--ink)}
+.form-grid label{display:grid;gap:4px}
+.wide{grid-column:1/-1}
+input,textarea,select{min-width:0;border:1px solid #b9c8e1;border-radius:8px;padding:8px 10px;color:var(--ink);background:#fff}
+textarea{min-height:62px;resize:vertical}
+.tracker-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.tracker-card h3{font-size:1.15rem;margin:5px 0}
+.tracker-card p{white-space:pre-wrap;overflow-wrap:anywhere;margin:3px 0}
+.tracker-card .buttons{margin-top:10px}
+.mistake-list{display:grid;gap:10px;margin-top:12px}
+.empty{padding:14px 0;color:var(--muted)}
+.notice{border:1px solid #efbf84;background:var(--amber);padding:10px;border-radius:8px;margin-bottom:12px}
+.screenreader{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:1050px){.shell{grid-template-columns:245px minmax(0,1fr);gap:17px;padding-inline:20px}.top-inner{padding-inline:20px}.panel,.lesson{padding:16px}}
+@media(max-width:800px){.shell{grid-template-columns:minmax(0,1fr);padding:16px}.sidebar{position:static;grid-row:2;grid-template-columns:1fr 1fr}.calendar{max-width:350px}.hero{padding:23px}}
+@media(max-width:560px){.top-inner{align-items:flex-start;flex-direction:column;gap:8px;padding:12px 16px}.top nav{gap:1px}.nav-button{padding:7px 8px}.lessons,.sidebar,.form-grid{grid-template-columns:1fr}.phase-day{grid-template-columns:66px 1fr}.phase-day small{grid-column:2;text-align:left}.hero .buttons .button{min-height:42px}.calendar{max-width:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">ƒ</span><span>IB Math AA SL</span></div>
+    <nav aria-label="Study navigation">
+      <button class="nav-button" data-view="daily" aria-current="page">Daily plan</button>
+      <button class="nav-button" data-view="calendar">Full schedule</button>
+      <button class="nav-button" data-view="exams">Practice exams</button>
+      <button class="nav-button" data-view="mistakes">Mistake tracker</button>
+    </nav>
+  </div>
+</header>
+<div class="shell">
+  <aside class="sidebar" aria-label="Calendar and progress">
+    <section class="panel">
+      <h2>Study calendar</h2>
+      <p class="sub">December 24, 2026 – January 30, 2027</p>
+      <div id="calendar-box"></div>
+      <div class="legend"><span><i class="key"></i>Timed exam</span><span><i class="key done"></i>Both topics complete</span></div>
+    </section>
+    <section class="panel sidebar-progress">
+      <h2>Your progress</h2>
+      <div class="progress-label"><span id="progress-text"></span><strong id="progress-percent"></strong></div>
+      <progress id="progress-bar" max="76" value="0" aria-label="Topics complete"></progress>
+      <button class="plain" data-view="mistakes" id="due-link"></button>
+      <p class="sub" id="save-status" role="status"></p>
+      <div class="buttons">
+        <button class="button secondary" data-backup="export">Backup</button>
+        <button class="button secondary" data-backup="restore">Restore</button>
+        <input id="backup-file" type="file" aria-label="Choose progress backup" accept=".json,application/json" hidden>
+      </div>
+      <p class="sub" id="backup-message" role="status"></p>
+    </section>
+  </aside>
+  <main id="main">
+    <div id="storage-warning" class="notice" role="status" hidden>Browser storage is unavailable. Your progress and mistakes will last for this session.</div>
+    <div id="view" class="view"></div>
+    <p class="screenreader" id="announcement" aria-live="polite"></p>
+    <noscript>Enable JavaScript to use the study calendar and practice tracker.</noscript>
+  </main>
+</div>
+<script>
+const lessons = [["Signed numbers","Track signs through parentheses, multiplication, and subtraction. Check the size and sign before simplifying.","Evaluate −3(4−7)−(−2).","4−7=−3, so −3(−3)+2=11.","Evaluate −4(2−5)+(-3)²−7.","2−5=−3, so 12+9−7=14."],["Fractions","Find a common denominator for addition. For division, multiply by the reciprocal. Keep exact fractions through the calculation.","Evaluate 3/4−5/6.","Use denominator 12. The result is 9/12−10/12=−1/12.","Evaluate (5/6−1/4) ÷ (7/8).","5/6−1/4=7/12. Then (7/12)(8/7)=2/3."],["Brackets and like terms","Multiply every term inside brackets by the outside factor. Add terms only when their variable powers match.","Simplify 3(2x−5)−2(x−4).","6x−15−2x+8=4x−7.","Simplify 4(2x−3)−3(x+2)+2x.","8x−12−3x−6+2x=7x−18."],["Linear equations","Apply each operation to both sides. With fractional coefficients, clear the denominator first and keep the brackets.","Solve (x−3)/4=2x−5.","x−3=8x−20, so 17=7x and x=17/7.","Solve (2x+1)/3−(x−2)/2=4.","Multiply by 6. Then 4x+2−3x+6=24, so x=16."],["Standard form","Write a×10ⁿ with 1≤a\u003c10. For addition, rewrite the numbers with a common power of ten.","Write 0.00042 in standard form.","Move the decimal four places right to get 4.2, so the power is −4. The answer is 4.2×10⁻⁴.","Write (3×10⁻⁴)+(8×10⁻⁵) in standard form.","8×10⁻⁵=0.8×10⁻⁴, so the result is 3.8×10⁻⁴."],["Percentages and multipliers","Turn a percentage change into a multiplier. Divide by the multiplier to find the original amount.","A price of 80 falls by 15%. Find the new price.","The multiplier is 0.85, giving 80×0.85=68.","A price becomes 72 after a 20% increase. Find its original value.","1.2P=72, so P=72/1.2=60."],["Integer exponent laws","For matching bases, add powers when multiplying, subtract when dividing, and multiply powers for a power of a power.","Simplify (x⁵/x²)² for x≠0.","Subtract first to get (x³)², then multiply the powers to get x⁶.","Simplify (x⁴+x³)/x², x≠0.","Divide each term by x². The result is x²+x."],["Rational exponents and radicals","For positive a, aᵐ⁄ⁿ is the nth root of a raised to m. A negative power adds a reciprocal.","Evaluate 27⁻²⁄³.","The cube root of 27 is 3. Square it to get 9 and take the reciprocal, giving 1/9.","Evaluate 16³⁄⁴ and simplify √72.","The fourth root of 16 is 2, so 2³=8. Also √72=√(36×2)=6√2."],["Logarithms as inverse powers","Read log base b of x as the exponent on b that gives x. A real logarithm requires a positive argument and a positive base other than 1.","Evaluate log₂(1/8).","2⁻³=1/8, so log₂(1/8)=−3.","Evaluate log₃(√27).","√27=3³⁄², so the logarithm is 3/2."],["Logarithm laws","Use product, quotient, and power laws. Combine same-base logs only after checking that their arguments are positive.","Simplify ln 12−ln 3.","The quotient law gives ln(12/3)=ln 4.","Solve log₂(x)+log₂(x−2)=3.","Require x>2. Then x(x−2)=8, so (x−4)(x+2)=0. Only x=4 satisfies the domain."],["Common-base exponential equations","Rewrite both sides with the same base, then equate full exponents. Expand all brackets before solving.","Solve 9ˣ⁺¹=3⁵.","9=3², so 2(x+1)=5 and x=3/2.","Solve 27ˣ⁺¹=(1/3)²ˣ⁻¹.","3(x+1)=−(2x−1). Thus 5x=−2 and x=−2/5."],["Change of base","Use x=ln A/ln b for bˣ=A. Keep the result exact for Paper 1 when exact form is acceptable.","Solve 5²ˣ=17.","2x ln 5=ln 17, so x=ln 17/(2 ln 5).","Solve 4·3ˣ⁻¹=28 exactly.","Divide by 4, then log both sides. x−1=ln 7/ln 3, so x=1+ln 7/ln 3."],["Arithmetic sequence terms","An arithmetic sequence adds the same d at every step. Use uₙ=u₁+(n−1)d. Subtract equations if two terms are given.","Given u₄=13 and u₇=25, find d and u₁.","There are three steps between the terms, so d=12/3=4. Then u₁=13−3×4=1.","Given u₃=11 and u₆=26, find u₁ and u₁₀.","d=(26−11)/3=5. u₁=11−2×5=1, so u₁₀=46."],["Arithmetic sums","Sₙ adds the first n terms. Use Sₙ=n(u₁+uₙ)/2 or substitute the nth-term rule.","Find the sum of the first 8 terms of 3, 7, 11, …","u₈=31, so S₈=8(3+31)/2=136.","An arithmetic series has u₁=18 and d=−3. Find the first positive n for which Sₙ=0.","Set n[36−3(n−1)]/2=0. For n>0, 39−3n=0 gives n=13."],["Geometric sequence terms","A geometric sequence multiplies by the same ratio r. Divide two known terms and count the steps between them.","If u₂=12 and u₅=96, find r.","u₅/u₂=r³=8, so r=2.","A geometric sequence has u₂=6 and u₄=54. Find the possible ratios.","r²=54/6=9, so r=3 or r=−3."],["Finite geometric sums","Use Sₙ=u₁(1−rⁿ)/(1−r) for r≠1. If r=1, the sum is n times the first term.","Find the sum of the first 4 terms of 5, 10, 20, …","S₄=5(1−2⁴)/(1−2)=75.","Find the sum of the first 5 terms of 3, −6, 12, …","r=−2, so S₅=3[1−(−2)⁵]/3=33."],["Infinite geometric series","Check that the magnitude of r is less than 1 before using S∞=u₁/(1−r). The terms then approach zero.","Find the sum of 9+3+1+…","r=1/3, so S∞=9/(2/3)=27/2.","An infinite geometric series starts at 12 and sums to 20. Find r.","20=12/(1−r), so r=1−12/20=2/5. Its magnitude is less than 1."],["Finding terms from sums","Use uₙ=Sₙ−Sₙ₋₁ for n≥2, and u₁=S₁. This also helps identify the sequence from a sum formula.","Given Sₙ=n²+2n, find u₄.","S₄=24 and S₃=15, so u₄=9.","Given Sₙ=2n²+3n, find u₁ and an expression for uₙ.","S₁=5. Subtract Sₙ₋₁ from Sₙ to get 4n+1, which gives 5 at n=1."],["Compound interest","Use A=P(1+r/m)ᵐᵗ, with r as a decimal annual nominal rate and m compounding periods per year. Write the setup before using the GDC.","Find the balance on 1000 after 2 years at 5% compounded annually.","A=1000(1.05)²=1102.50.","Find the balance on 2400 after 3 years at 6% compounded monthly, to the nearest cent.","Use 2400(1+0.06/12)³⁶=2872.03 to the nearest cent."],["Depreciation and reverse growth","Use value=initial value×(1−r)ᵗ for constant percentage depreciation. Divide by the entire growth factor to recover the initial value.","A machine worth 5000 loses 10% each year. Find its value after 2 years.","5000(0.9)²=4050.","A car is worth 12,800 after 2 years of 20% annual depreciation. Find its original price.","P(0.8)²=12800, so P=12800/0.64=20000."],["Growth thresholds","Write an inequality and solve for time. When the question asks for complete periods, check that the chosen integer is the first one to work.","At 10% annual growth, when does 1000 first exceed 1200 at a year-end?","After one year it is 1100. After two years it is 1210. The first time is 2 years.","At 5% annual growth, find the first whole year when 2000 exceeds 2500.","t>ln(1.25)/ln(1.05)≈4.57. At year 4 the amount is about 2431.01. At year 5 it is about 2552.56."],["Binomial coefficients","Use Pascal’s triangle or ⁿCᵣ=n!/[r!(n−r)!] for coefficients. The row starts with r=0.","Find ⁶C₂ without a calculator.","Compute (6×5)/(2×1)=15.","Find ⁸C₃ and ⁸C₅ by hand.","⁸C₃=(8×7×6)/(3×2×1)=56. Symmetry gives ⁸C₅=56."],["Binomial expansion","For (a+b)ⁿ, the term indexed by r is ⁿCᵣ aⁿ⁻ʳbʳ. Keep negative signs inside powers.","Expand (x−2)³.","Use coefficients 1,3,3,1 to get x³−6x²+12x−8.","Expand (2x−1)⁴.","The five terms are 16x⁴−32x³+24x²−8x+1."],["Finding a particular coefficient","Write the general term, match the requested power, then simplify only its numerical coefficient.","Find the coefficient of x² in (x+3)⁴.","Choose two x factors and two 3 factors. The coefficient is ⁴C₂×3²=54.","Find the coefficient of x³ in (2x−1)⁵.","Choose three 2x factors and two −1 factors. ⁵C₃×2³×(−1)²=80."],["Straight-line equations","Calculate gradient from two points. Use y−y₁=m(x−x₁) and rewrite in the requested form.","Find the line through (1,4) and (3,10).","m=(10−4)/(3−1)=3, giving y−4=3(x−1), or y=3x+1.","Find the gradient, equation, and x-intercept of the line through (−2,5) and (4,−1).","m=−1 and y=−x+3. At y=0, x=3, so the intercept is (3,0)."],["Perpendicular lines and intersections","For nonvertical, nonhorizontal perpendicular lines, multiply their gradients to get −1. To find an intersection, set the two y expressions equal.","Find the intersection of y=2x+1 and y=−x+7.","2x+1=−x+7, so x=2 and y=5.","Find the line through (4,2) perpendicular to y=2x−3, then find where the lines meet.","The perpendicular line is y=−x/2+4. Equating gives x=14/5 and y=13/5."],["Function notation","Translate f(a) into substitution and f(x)=a into solving an equation. Use brackets when the input is negative.","For f(x)=x²−3x, find f(−2).","f(−2)=4+6=10.","Given f(x)=2x²−1, find f(−3) and solve f(x)=17.","f(−3)=17. The equation gives x²=9, so x=−3 or 3."],["Domain and range","The domain is the set of allowed inputs. The range is the set of attainable outputs. Check roots, denominators, and any specified interval.","Find the domain and range of f(x)=√(x−2)+1.","Require x−2≥0, so x≥2. The square root is nonnegative, so y≥1.","Find the domain and range of f(x)=5−√(x+4).","x≥−4 and y≤5. The output is 5 at x=−4 and falls as x grows."],["Graph features and intersections","Label intercepts, extrema, and any asymptotes. Set expressions equal to find where two graphs meet.","Where do y=x² and y=x+2 meet?","Solve x²−x−2=0. Then x=2 or −1, yielding (2,4) and (−1,1).","Find both intercepts and the vertex of y=(x−3)²−4.","The x-intercepts are (1,0),(5,0), the y-intercept is (0,5), and the vertex is (3,−4)."],["Composite functions","In f(g(x)), compute g first and put its whole output into f. Check the domain of both stages.","If f(x)=x² and g(x)=x−3, find f(g(x)) and g(f(x)).","f(g(x))=(x−3)², while g(f(x))=x²−3.","If f(x)=3x+1 and g(x)=x², find f(g(−2)) and g(f(−2)).","g(−2)=4 so f(4)=13. f(−2)=−5 so g(−5)=25."],["Inverse functions","Write y=f(x), isolate x in terms of y, then switch notation. Domain and range swap, with a one-to-one domain where needed.","Find the inverse of f(x)=3x−5.","y=3x−5 gives x=(y+5)/3. Thus f⁻¹(x)=(x+5)/3.","Find the inverse of f(x)=x²+4 on x≥0 and give its domain.","x=√(y−4) because x≥0. Therefore f⁻¹(x)=√(x−4) with domain x≥4."],["Graph transformations","An outside change affects y and an inside change affects x. In f(x−a), the original point moves right by a.","The graph of f has point (2,5). Map it to y=2f(x−3)−1.","Shift x right by 3 and send y to 2y−1, giving (5,9).","Map the point (4,−3) to y=−f(2x)+1.","Solve 2x=4 and transform the output to −(−3)+1. The image is (2,4)."],["Three forms of a quadratic","Use expanded form for the y-intercept, factored form for roots, and vertex form for the turning point.","Convert (x−3)(x+1) to expanded and vertex form.","x²−2x−3=(x−1)²−4, with vertex (1,−4).","Write 2(x+1)²−8 in expanded and factored form.","Expanded form is 2x²+4x−6. Factored form is 2[(x+1)−2][(x+1)+2]=2(x−1)(x+3)."],["Factoring and roots","For a monic quadratic, find two numbers with the required product and sum. Apply the zero-product rule after setting one side to zero.","Solve x²−x−12=0.","(x−4)(x+3)=0, so x=4 or x=−3.","Solve 2x²−7x+3=0 by factoring.","(2x−1)(x−3)=0, so x=1/2 or x=3."],["Completing the square","With leading coefficient 1, add and subtract the square of half the x coefficient. With other leading coefficients, factor them first from the x terms.","Write 2x²+8x+1 in vertex form.","2(x²+4x)+1=2[(x+2)²−4]+1=2(x+2)²−7.","Find the minimum point of y=3x²−12x+10.","3[(x−2)²−4]+10=3(x−2)²−2, so the minimum is (2,−2)."],["Discriminant and number of roots","Compute Δ=b²−4ac. A positive Δ gives two real roots, zero gives one repeated real root, and negative gives no real roots.","For which k does x²+4x+k=0 have a repeated root?","16−4k=0, so k=4.","Find the range of k for which 2x²−3x+k=0 has two distinct real roots.","9−8k>0, so k\u003c9/8."],["Quadratic formula and exact roots","Identify a, b, c with their signs. Use x=(−b±√Δ)/(2a) and simplify the radical when possible.","Solve x²−4x+1=0 exactly.","Δ=12, so x=(4±2√3)/2=2±√3.","Solve 2x²+4x−1=0 exactly.","Δ=24, so x=(−4±2√6)/4=−1±√6/2."],["Quadratic inequalities","Find the roots, then test the signs in the intervals between and beyond them. Include roots for ≤ or ≥.","Solve (x−1)(x−5)\u003c0.","The factors have opposite signs for 1\u003cx\u003c5.","Solve 2x²−x−3≥0.","Factor as (2x−3)(x+1). The upward quadratic is nonnegative for x≤−1 or x≥3/2."],["Rational graphs and asymptotes","Find where an unreduced denominator is zero and check for cancellations. For a linear-over-linear function with no cancellation, the horizontal asymptote is the ratio of leading coefficients.","Find the asymptotes of y=(2x+1)/(x−3).","The vertical asymptote is x=3. The horizontal asymptote is y=2.","Find the zero and asymptotes of y=(3x−6)/(2x+4).","The zero is x=2. The asymptotes are x=−2 and y=3/2."],["Exponential and logarithmic graphs","A basic exponential has a horizontal asymptote. Its inverse logarithm has a vertical asymptote. Apply any shifts before stating the domain and range.","State the asymptote and range of y=2ˣ+3.","The asymptote is y=3 and the range is y>3.","Find the domain, vertical asymptote, and x-intercept of y=log₂(x−1)−2.","The domain is x>1 and the asymptote is x=1. At y=0, x−1=4, so the intercept is (5,0)."],["3D distance, midpoint and angles","Find displacement and distance in all three coordinates. For angle to a plane, identify the line’s projection onto that plane and use a right triangle.","Find the distance and midpoint from (0,1,2) to (2,4,8).","Distance=√(2²+3²+6²)=7. Midpoint=(1, 5/2, 5).","A line rises 4 units above a horizontal plane over a horizontal run of 3. Find its length and angle to the plane.","Length=√(3²+4²)=5. The angle is arctan(4/3)≈53.1°."],["Volumes and surface areas","Split compound solids into familiar pieces. Count only exposed faces for surface area and keep square or cubic units.","Find the volume of a sphere with radius 3.","V=4π(3³)/3=36π cubic units.","A solid is a cylinder of radius 2 and height 5 with a hemisphere of radius 2 on top. Find its total volume.","Cylinder volume=20π. Hemisphere volume=16π/3. The total is 76π/3."],["Right-triangle trigonometry","Name the opposite, adjacent, and hypotenuse relative to the angle. Use sine, cosine, or tangent, then check the angle mode.","A right triangle has opposite side 3 and adjacent side 4. Find the hypotenuse and sin θ.","The hypotenuse is 5 by Pythagoras. sin θ=3/5.","A ladder touches a wall 6 m up and its base is 2.5 m from the wall. Find its length and angle to the ground.","Length=√(36+6.25)=6.5 m. The angle is arctan(6/2.5)≈67.4°."],["Sine rule and the ambiguous case","Pair each side with its opposite angle. For SSA, check both θ and 180°−θ against the triangle angle sum.","Given A=30°, a=5, b=8, find the possible values of B.","sin B=8sin30°/5=0.8. B≈53.1° or 126.9°, both possible.","Given A=45°, a=6, b=6√2, find angle B and angle C.","sin B=1, so B=90°. Then C=45°."],["Cosine rule","Use a²=b²+c²−2bc cos A for two sides with the included angle or to find an angle from three sides.","Sides 5 and 7 enclose 60°. Find the opposite length.","Use a²=25+49−70×(1/2)=39, so a=√39.","Sides 5 and 8 enclose 120°. Find the opposite side exactly.","a²=25+64−80(−1/2)=129, so a=√129."],["Triangle area and applications","Use area=ab sin C/2 when the two sides enclose angle C. Draw and label a triangle before using an application formula.","Sides 8 and 5 enclose 30°. Find the area.","A=8×5×(1/2)/2=10.","Two paths from the same point have lengths 10 km and 6 km with a 150° angle between them. Find the area between the paths and their endpoints.","A=10×6×sin150°/2=15 km²."],["Radians and exact angles","Use 180°=π rad. Keep multiples of π exact during conversions.","Convert 150° to radians.","150π/180=5π/6.","Convert 7π/6 to degrees and 315° to radians.","7×180°/6=210°. Also 315π/180=7π/4."],["Arc lengths and sector areas","Use s=rθ and A=r²θ/2 with θ in radians. For a sector perimeter, include both radii.","Find the arc length and area for r=6, θ=π/3.","s=2π and A=6π.","A sector has radius 4 cm and area 6π cm². Find its angle and perimeter.","θ=2(6π)/16=3π/4. The arc is 3π, so the perimeter is 8+3π cm."],["Unit circle and exact values","Use (cos θ,sin θ) on the unit circle. Find the reference angle, then apply quadrant signs.","Find sin(5π/6) and cos(5π/6).","The reference angle is π/6 in quadrant II. The values are 1/2 and −√3/2.","Find sin(7π/4), cos(7π/4), and tan(7π/4).","The reference angle is π/4 in quadrant IV. The values are −√2/2, √2/2, and −1."],["Pythagorean and double-angle identities","Practise sin²x+cos²x=1, sin 2x=2sin x cos x, and equivalent forms of cos 2x.","If cos x=4/5 and x is acute, find sin 2x.","sin x=3/5, giving sin 2x=24/25.","If sin x=5/13 and π/2\u003cx\u003cπ, find sin 2x and cos 2x.","cos x=−12/13. sin 2x=−120/169 and cos 2x=1−2(25/169)=119/169."],["Trig graphs and period","For y=a sin(bx)+d, identify amplitude ∣a∣, midline y=d, and period 2π/∣b∣ in radians. Apply horizontal shifts to the key points.","Read the amplitude, period, and midline of y=3cos(2x)−1.","Amplitude 3, period π, and midline y=−1.","Give the period, range, and first maximum for x≥0 of y=2sin(3x)+1.","Period 2π/3, range [−1,3]. The first maximum occurs when 3x=π/2, so x=π/6."],["Solving trig equations","Isolate the trig function, find all reference-angle solutions, and check every solution against the stated interval.","Solve 2sin x=1 for 0≤x\u003c2π.","sin x=1/2 in quadrants I and II, so x=π/6 or 5π/6.","Solve cos(2x)=0 for 0≤x\u003c2π.","Use 0≤2x\u003c4π. Then x=π/4, 3π/4, 5π/4, or 7π/4."],["Populations, samples and bias","Define the target population, identify how the sample was selected, and find any source of underrepresentation. Contrast random and stratified sampling methods by their selection process.","A survey of all students samples only robotics club members. Identify the sampling issue.","The club may differ from the full population. Random selection across grades or stratified sampling would improve coverage.","A school has 80 Year 1 and 120 Year 2 students. Design a proportional stratified sample of 25.","Randomly choose 10 from Year 1 and 15 from Year 2, using proportions 80/200 and 120/200."],["Data types and outliers","Classify counts as discrete and measurements as continuous. Check how extreme points affect summaries and whether unusual values are plausible.","For 3, 4, 4, 5, 30, calculate the mean and median.","The mean is 46/5=9.2 and the median is 4. The large value raises the mean substantially.","Removing 40 from 2, 4, 6, 8, 40 changes the mean by how much? Classify the data if they are attendance counts.","The mean falls from 12 to 5, a decrease of 7. Attendance counts are discrete."],["Histograms and frequency density","For unequal class widths, frequency density is frequency divided by width. Represent frequency as bar area.","A width-5 class has frequency 20. Find the histogram height.","Frequency density=20/5=4.","A class from 10 to 20 has density 1.6, and a class from 20 to 25 has density 3. Find both frequencies and their total.","Multiply each density by its width. Frequencies are 16 and 15, for a total of 31."],["Cumulative frequency and percentiles","Add frequencies from the lowest interval upward. On the graph, move horizontally from the required cumulative count to the curve and read down to the x-axis.","A cumulative curve has total 80 observations. What cumulative counts give the median and quartiles?","Use 40 for the median, 20 for Q₁, and 60 for Q₃.","The cumulative frequency at 30 is 18 and at 40 is 33, out of 60. How many observations are above 30 and at most 40?","33−18=15 observations, which is 25% of the sample."],["Quartiles, box plots and IQR","Read the median and quartiles from a box plot. IQR=Q₃−Q₁. Use 1.5×IQR fences when a question calls for that convention.","Given Q₁=10 and Q₃=18, find the upper outlier fence.","IQR=8. The upper fence is 18+1.5(8)=30.","Given min=2, Q₁=6, median=9, Q₃=14 and max=24, find the IQR and decide if 24 is an upper outlier by the fence rule.","IQR=8. The upper fence is 14+12=26, so 24 lies within the fence."],["Mean, median and mode","Order data for the median, count values for the mode, and divide the total by the number of observations for the mean.","Find mean, median, and mode of 2, 3, 3, 4, 8.","The mean is 20/5=4. The median and mode are both 3.","Six numbers have mean 7. Adding a seventh number raises the mean to 8. Find the new number.","The old sum is 42. The new sum is 56. The added value is 14."],["Estimating the grouped mean","Represent each class by its midpoint, multiply by the class frequency, add the products, and divide by total frequency.","Classes 0–10 and 10–20 have frequencies 2 and 6. Estimate the mean.","Use midpoints 5 and 15. The estimate is (10+90)/8=12.5.","Classes 0–10, 10–20, and 20–30 have frequencies 3, 4, and 3. Estimate the mean and state the modal class.","The weighted total is 150 and the frequency total is 10, giving 15. The modal class is 10–20."],["Variance, SD and data changes","The standard deviation measures spread around the mean and its square is the variance. Under y=ax+b, the mean becomes a times the mean plus b, and SD is scaled by ∣a∣.","If the mean is 8 and SD is 2, find both after y=3x+5.","New mean=3×8+5=29. New SD=3×2=6.","A dataset has mean 12 and variance 9. For y=2x−4, find the new mean, SD, and variance.","Mean=20, SD=2×3=6, and variance=36."],["Scatterplots and correlation","Describe direction and strength. Look for outliers and consider whether a straight-line model fits. Correlation describes association.","Interpret r=−0.92.","There is a strong negative linear association.","Compare r=0.15 and r=−0.78. Which is the stronger linear association and how does its direction change?","−0.78 is stronger because its magnitude is larger, and the association is negative."],["Regression of y on x","Use y=a+bx to predict y from a given x, interpret b in context, and check if the prediction is within the observed x range.","For y=4+1.5x, predict y when x=6.","Substitute x=6 to get y=13. The predicted y increases 1.5 units per unit increase in x.","A regression predicts score=32+4.2(hours), with observed hours from 1 to 8. Predict at 5 hours and assess a prediction at 12 hours.","At 5 hours the prediction is 53. A 12-hour prediction extrapolates beyond the observed range."],["Basic probability and complements","Identify equally likely outcomes, count the event, and divide by total possible outcomes. Use P(A′)=1−P(A).","Find the probability of rolling a number greater than 4 on a fair die.","There are 2 outcomes out of 6, so P=1/3.","Two fair dice are rolled. Find the probability that at least one die shows 6.","The complement is no 6 on either die, with probability (5/6)². The answer is 11/36."],["Combined events and trees","Use P(A∪B)=P(A)+P(B)−P(A∩B). Multiply along a tree path and add disjoint paths that contribute to the event.","If P(A)=0.5, P(B)=0.4 and P(A∩B)=0.2, find P(A∪B).","0.5+0.4−0.2=0.7.","A bag has 3 red and 2 blue counters. Draw twice without replacement. Find the probability of one of each colour.","RB is (3/5)(2/4)=3/10 and BR is (2/5)(3/4)=3/10. The total is 3/5."],["Conditional probability and independence","Condition on the event after the bar. Check independence by testing P(A∩B)=P(A)P(B).","If P(A∩B)=0.12 and P(B)=0.3, find P(A given B).","P(A given B)=0.12/0.3=0.4.","Suppose P(A)=0.4, P(B)=0.5 and P(A∪B)=0.7. Are A and B independent?","P(A∩B)=0.4+0.5−0.7=0.2. This equals 0.4×0.5, so they are independent."],["Expected occurrences and mixed diagrams","Use n·p for an expected count. In Venn diagrams, fill the overlap first and check that all regions add to the total.","Out of 80 trials with success chance 0.25, find the expected number of successes.","80×0.25=20 successes.","In 50 trials, 21 had A, 18 had B, and 7 had both. Find the relative frequency of neither. Use it to predict the count in 200 trials.","A∪B occurred 21+18−7=32 times. Neither occurred 18 times. The relative frequency is 18/50, so the prediction is 72."],["Discrete random variables","A probability distribution gives a probability to each possible value. Check that probabilities sum to 1, then use E(X)=ΣxP(X=x).","For x=0,1,2 with probabilities 0.2,0.5,0.3, find E(X).","0×0.2+1×0.5+2×0.3=1.1.","X takes 0, 1, 3 with probabilities k, 2k, k. Find k and E(X).","4k=1, so k=1/4. The expected value is 0+1/2+3/4=5/4."],["Binomial distribution","Check fixed n, independent trials, two outcomes, and constant p. Use a complement for at least one, or the appropriate binomial GDC function.","For X~Bin(4,0.2), find P(X≥1).","1−P(X=0)=1−(0.8)⁴=0.5904.","For X~Bin(5,0.4), find its mean, variance, and P(X=2).","Mean=np=2. Variance=np(1−p)=1.2. The probability is ⁵C₂(0.4)²(0.6)³=0.3456."],["Normal distribution fundamentals","Draw and shade the requested region. Enter the correct mean and SD in the normal CDF, using the given tail direction.","If a normal variable has mean 70, what is P(X>70)?","The normal curve is symmetric around its mean, so the probability is 0.5.","A normal variable has mean 50 and SD 5. Use the GDC to find P(X\u003c55).","55 is one SD above the mean. The normal CDF gives approximately 0.8413."],["Standardization and inverse normal","Use z=(x−μ)/σ to compare values. For percentiles, enter the accumulated area from the left in inverse normal.","A value of 82 comes from a normal distribution with mean 70 and SD 6. Find z.","z=(82−70)/6=2.","Find the 90th percentile of a normal distribution with mean 100 and SD 15.","Inverse normal at 0.90 gives z≈1.2816. Then x=100+15(1.2816)≈119.2."],["Regression of x on y","When predicting x from y, use a fitted x-on-y equation. The two regression lines use different prediction errors.","For x=7+0.3y, predict x when y=20.","x=7+0.3×20=13.","The two regression lines are y=2+1.6x and x=1+0.4y. Predict x from y=15 and y from x=5.","Using the matching equation for each direction, x=7 and y=10."],["Conditional probability formula practice","Use P(A∩B)=P(A given B)P(B). Redraw the sample space when the condition restricts the outcomes.","If P(A given B)=3/5 and P(B)=1/2, find P(A∩B).","P(A∩B)=(3/5)(1/2)=3/10.","A fair die is rolled. Given that the result is even, find the probability that it is greater than 3. Are the events independent?","The even outcomes are 2,4,6, with two greater than 3. The conditional probability is 2/3. The unconditional probability is 1/2, so the events are dependent."],["Limits and average rate of change","Read a limit from nearby inputs. If substituting into a rational expression gives 0/0, try factoring before evaluating. The secant slope uses change in output divided by change in input.","Find the limit of (x²−9)/(x−3) as x approaches 3.","For x≠3 the expression simplifies to x+3, which approaches 6.","Find the limit of (x²−16)/(x−4) as x approaches 4. Then find the average rate of change of x² from 4 to 5.","The limit is 8 from x+4. The average rate is (25−16)/(5−4)=9."],["Derivative preview","Read the derivative as instantaneous slope. For integer powers greater than zero, use d(xⁿ)/dx=nxⁿ⁻¹ and differentiate polynomial terms separately.","Find the slope of y=x²+3x at x=2.","y′=2x+3, so the slope is 7 at x=2.","Differentiate f(x)=2x³−5x+7 and find its tangent slope at x=−1.","f′(x)=6x²−5. At x=−1, the slope is 1."],["Paper 1 mixed warm-up","Keep exact answers and show equation setup, substitutions, and all roots that meet the stated conditions. Use this short warm-up before the final timed set.","Solve 4ˣ=32 by hand.","Rewrite 4ˣ as 2²ˣ and 32 as 2⁵. Then x=5/2.","Find the smaller root of x²−6x+5=0 and the coefficient of x² in (x+2)³.","(x−1)(x−5)=0, so the smaller root is 1. The coefficient is ³C₂×2=6."],["Paper 2 mixed warm-up","Write the model or probability statement before entering values. Keep full calculator precision until the final answer and label the result.","Find the expected successes in 30 independent trials with p=0.4.","E(X)=np=30×0.4=12.","Find the value after 3 years of 8% annual depreciation starting at 1500. Also find P(X≥1) for X~Bin(6,0.2).","1500(0.92)³≈1168.03. For the binomial, 1−0.8⁶=0.737856."],["Inverse normal with unknown parameters","Convert each percentile into a z-score. Write x=μ+zσ for each known percentile and solve the two equations.","The z-scores at x=40 and x=60 are −1 and 1. Find μ and σ.","40=μ−σ and 60=μ+σ. Add to get μ=50 and subtract to get σ=10.","Under a normal model, x=18 has z=−0.5 and x=28 has z=2. Find μ and σ.","Subtract the equations: 10=2.5σ, so σ=4. Substitute to get 18=μ−2, so μ=20."],["Derivatives as slopes and rates","A secant gives the average rate on an interval. A derivative is the limiting slope as the interval shrinks to the point. Read its sign and units in context.","For s(t)=t² metres, find the average speed from t=2 to t=3, then the instantaneous speed at t=2.","The average is (9−4)/1=5 m/s. Starting at t=2, the secant slope over h seconds is 4+h, which approaches 4 m/s.","For s(t)=3t² metres, find the average rate from 1 to 2 seconds and the instantaneous rate at 1 second using a shrinking interval.","Average rate=(12−3)/1=9 m/s. For the instant rate, [3(1+h)²−3]/h=6+3h, which approaches 6 m/s."],["Tangent and normal equations","Find the point and derivative at the same x-value. The tangent uses that slope, and the normal uses its negative reciprocal if the tangent has a nonzero slope.","For y=x² at x=1, find the two lines.","The point is (1,1) and the tangent slope is 2. Tangent y−1=2(x−1), normal y−1=−(x−1)/2.","Find the tangent and normal to y=x³−x at x=1.","The point is (1,0) and slope 3−1=2. The tangent is y=2(x−1) and the normal is y=−(x−1)/2."],["Increasing, decreasing and second derivatives","The sign of f′ tells you whether f increases or decreases on an interval. The sign of f″ tells you whether the slopes rise or fall there.","For f(x)=x³−3x, identify where it increases and where f″ is positive.","f′=3(x²−1), positive when x\u003c−1 or x>1. f″=6x is positive when x>0.","For f(x)=x³−12x, find its decreasing interval and tell where the graph is concave down.","f′=3(x²−4) is negative for −2\u003cx\u003c2. f″=6x is negative for x\u003c0."],["Derivatives of sin, cos, exp and log","Use radians for trig derivatives. The derivatives of sin x, cos x, eˣ and ln x are cos x, −sin x, eˣ and 1/x, respectively.","Differentiate eˣ+ln x−2cos x for x>0.","The derivative is eˣ+1/x+2sin x.","Differentiate 4sin x+3cos x−2eˣ+5ln x, x>0.","The derivative is 4cos x−3sin x−2eˣ+5/x."],["Chain, product and quotient rules","Chain rule for an inside function. Product rule f′g+fg′. Quotient rule (f′g−fg′)/g². Choose the rule by reading the expression from the outside.","Differentiate eˣ², xeˣ, and (x+1)/(x−1).","Chain gives 2xeˣ². Product gives (1+x)eˣ. Quotient gives −2/(x−1)².","Differentiate sin(3x), x²ln x, and x/(1+x²).","The results are 3cos(3x), 2x ln x+x, and (1−x²)/(1+x²)²."],["Antiderivatives and initial conditions","Reverse the power rule. Raise the power by 1 and divide by the new power. Include the constant, then use the given point to find it.","Given F′(x)=6x²+4 and F(0)=3, find F.","Integrate: F=2x³+4x+C. At x=0, C=3.","Given F′(x)=4x³−6x and F(1)=9, find F(x).","F=x⁴−3x²+C. At x=1, 1−3+C=9, so F=x⁴−3x²+11."],["Definite integrals and area","Evaluate an antiderivative at the upper bound and subtract its value at the lower bound. When the graph is above the axis, the definite integral is the area. Compare with the GDC.","Find the area under y=2x+1 from x=0 to x=2.","An antiderivative is x²+x. At x=2 it is 6 and at x=0 it is 0, so the area is 6.","Find the area under y=x²+2 from x=1 to x=3. Check it with the GDC.","Use x³/3+2x. Subtract the values at 3 and 1 to obtain 38/3 square units."],["Optimization preview","Use a constraint to write the quantity to be optimized in one variable. Find where its derivative is zero and check the interval and endpoint values.","A rectangle has perimeter 20. Find the greatest possible area.","Its area is A=x(10−x). A′=10−2x, giving x=5. This is the maximum because the parabola opens down. The area is 25.","A rectangle has perimeter 36. Find the dimensions that maximize its area.","The length is 18−x. A′=18−2x, so x=9. The maximum occurs at a 9 by 9 square."]];
+const timeZone = "Asia/Tashkent";
+const firstDay = "2026-12-24";
+const lessonMinutes = 75;
+const hours = [
+  ["30 min", "Recall and no-calculator arithmetic"],
+  ["75 min", "First topic"],
+  ["75 min", "Second topic"],
+  ["75 min", "Past-paper work"],
+  ["45 min", "Mark, correct, and retry"],
+  ["60 min total", "Breaks between blocks"],
+];
+
+const source = {
+  meloni: "https://www.pietromeloni.com/ib-practice/ib-maths-aa-sl",
+  examArchive: "https://www.exampaperspractice.co.uk/ib-papers/mathematics/analysis-and-approaches-sl-past-papers/",
+  may2023: "https://www.genzab.ai/pastpapers/ibdp/mathematics-analysis-and-approaches-sl/2023-may",
+  nov2023: "https://www.genzab.ai/pastpapers/ibdp/mathematics-analysis-and-approaches-sl/2023-nov",
+  nov2025: "https://www.genzab.ai/pastpapers/ibdp/mathematics-analysis-and-approaches-sl/2025-nov",
+  maker: "https://www.christosnikolaidis.com/en/maa-exercise/",
+  rv: "https://www.revisionvillage.com/ib-math/analysis-and-approaches-sl/questionbank/",
+  formula: "https://www.ibmathematics.org/wp-content/uploads/2021/03/AA-formula-booklet.pdf",
+  official: "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/dp-mathematics-analysis-and-approaches-specimen-papers-en.pdf",
+  may23p1a: "https://www.exampaperspractice.co.uk/wp-content/uploads/Mathematics_analysis_and_approaches_paper_1__TZ1_SL-2.pdf",
+  may23p1b: "https://www.exampaperspractice.co.uk/wp-content/uploads/Mathematics_analysis_and_approaches_paper_1__TZ2_SL-2.pdf",
+  may23p2b: "https://mrkeeleysclassroom.weebly.com/uploads/1/4/6/0/146070983/may_2023_tz2_paper_2.pdf",
+  nov23p1b: "https://www.exampaperspractice.co.uk/wp-content/uploads/Mathematics_analysis_and_approaches_paper_1__TZ2_SL-1.pdf",
+  nov25p1: "https://www.exampaperspractice.co.uk/wp-content/uploads/Math-AA-SL-P1-qp.pdf",
+};
+
+
+const weeks = [
+  { start: 0, title: "Week 1 · Rebuild the foundations", advance: "Number skills, equations, and logarithms" },
+  { start: 7, title: "Week 2 · Data and graphs", advance: "January statistics · SL 4.1–4.3" },
+  { start: 14, title: "Week 3 · Probability and regression", advance: "January statistics and probability · SL 4.3–4.6" },
+  { start: 21, title: "Week 4 · Distributions", advance: "February topics · SL 4.7–4.12" },
+  { start: 28, title: "Week 5 · Differential calculus", advance: "March topics · SL 5.1–5.4, 5.6–5.7" },
+  { start: 35, title: "Final stretch · Integral calculus and mock", advance: "March integration · SL 5.5, with an April optimization preview" },
+];
+
+const recallRotation = [
+  ["Number and algebra", "Fractions and signed arithmetic, standard form, exponent laws, and logarithms. Do three short calculations by hand."],
+  ["Sequences, series, and finance", "Arithmetic term and sum, geometric term and sum, the infinite-sum condition, and a percentage multiplier. Write one formula setup from memory."],
+  ["Lines and functions", "Gradient and intercepts, domain and range, graph features, intersections, composition, and inverse. Sketch one graph and label its features."],
+  ["Quadratics and transformations", "Expanded, vertex, and factored forms, roots, discriminant, and graph shifts. Recall the graph shape and asymptotes of rational and exponential/log functions."],
+  ["Geometry and triangles", "3D distance, surface area and volume, right triangles, sine rule, cosine rule, and triangle area. Draw and label one diagram."],
+  ["Circular trigonometry", "Radians, arc and sector, exact unit-circle values, identities, graphs, and trig equations. Solve one exact-value problem."],
+  ["Binomial theorem and mixed recall", "Calculate a binomial coefficient. Retry one prior mistake from each of two different units before sitting the checkpoint."],
+];
+
+const rotation = [
+  [1, 2], [13, 4], [25, 7], [34, 8], [43, 9], [47, 10], [22, 14],
+  [3, 53], [15, 54], [30, 55], [35, 56], [45, 57], [49, 58], [24, 59],
+  [5, 60], [16, 61], [31, 62], [36, 63], [44, 64], [50, 65], [21, 66],
+  [11, 67], [17, 68], [32, 69], [39, 70], [42, 71], [52, 72], [20, 77],
+  [6, 73], [19, 78], [28, 74], [37, 79], [46, 80], [51, 81], [18, 82],
+  [41, 83], [38, 84], [75, 76],
+];
+
+function lessonBank(number) {
+  if (number <= 24) return "number-and-algebra";
+  if (number <= 40) return "functions";
+  if (number <= 52) return "geometry-and-trigonometry";
+  if (number <= 72 || number === 77) return "statistics-and-probability";
+  return "calculus";
+}
+
+const exams = [
+  { day: 6, title: "Week 1 · Four-strand Paper 1 check", time: "40 min · No calculator", max: 22, parts: [
+    ["May 2023 · Paper 1 · TZ1", "Q1 and Q8(a–b) · straight lines and arithmetic sums · 11 marks", source.may23p1a],
+    ["May 2023 · Paper 1 · TZ2", "Q1 and Q7(a–c) · sector geometry and quadratic forms · 11 marks", source.may23p1b],
+  ] },
+  { day: 13, title: "Week 2 · Term 1 and descriptive statistics", time: "55 min · No calculator", max: 32, parts: [
+    ["May 2023 · Paper 1 · TZ1", "Q8(c–e) · arithmetic and geometric sequence rules · 8 marks", source.may23p1a],
+    ["Nov 2023 · Paper 1 · TZ2", "Q5–6 · triangle trig and binomial theorem · 12 marks", source.nov23p1b],
+    ["Nov 2025 · Paper 1 · 8825–7109", "Q1 · graph transformations · 4 marks", source.nov25p1],
+    ["Official IB specimen · SL Paper 1", "Q7(a–d) · cumulative frequency and box plots · 8 marks", source.official + "#page=84"],
+  ] },
+  { day: 20, title: "Week 3 · Term 1, probability, and regression", time: "38 min without calculator + 24 min with GDC", max: 34, parts: [
+    ["May 2023 · Paper 1 · TZ1", "Q2 and Q6 · functions, inverses and trigonometric graphs · 13 marks", source.may23p1a],
+    ["Nov 2023 · Paper 1 · TZ2", "Q3 · combined probability · 4 marks", source.nov23p1b],
+    ["May 2023 · Paper 2 · TZ2", "Q1, Q3 and Q5 · regression, exponential models, binomial and geometric sequences · 17 marks", source.may23p2b],
+  ] },
+  { day: 27, title: "Week 4 · Term 1 and distributions", time: "40 min without calculator + 24 min with GDC", max: 30, parts: [
+    ["May 2023 · Paper 1 · TZ2", "Q8(a–b) · trig identities and sine rule · 6 marks", source.may23p1b],
+    ["Nov 2025 · Paper 1 · 8825–7109", "Q2 and Q6 · arithmetic series and quadratic vertices · 14 marks", source.nov25p1],
+    ["May 2023 · Paper 2 · TZ2", "Q4 and Q8(a) · normal, binomial and trig period · 10 marks", source.may23p2b],
+  ] },
+  { day: 34, title: "Week 5 · Term 1, probability, and differentiation", time: "50 min without calculator + 15 min with GDC", max: 34, parts: [
+    ["May 2023 · Paper 1 · TZ1", "Q7(a–c) · function value, product rule and a stationary point · 9 marks", source.may23p1a],
+    ["Nov 2025 · Paper 1 · 8825–7109", "Q3 and Q5 · probability and logarithmic equations · 12 marks", source.nov25p1],
+    ["May 2023 · Paper 2 · TZ2", "Q2 and Q8(b–d) · 3D trigonometry and trig modelling · 13 marks", source.may23p2b],
+  ] },
+  { day: 37, title: "Final mock · Review through March", time: "75 min without calculator + 45 min with GDC", max: 55, parts: [
+    ["Nov 2025 · Paper 1 · 8825–7109", "Q4(a) and Q7 · quadratics, transformations and inverses · 17 marks", source.nov25p1],
+    ["May 2023 · Paper 1 · TZ1", "Q5 · exact logarithms and discriminant · 6 marks", source.may23p1a],
+    ["May 2023 · Paper 1 · TZ2", "Q4 and Q6 · probability and composite functions · 12 marks", source.may23p1b],
+    ["May 2023 · Paper 2 · TZ2", "Q7 and Q9(a–b) · inverses, differentiation, area, and probability · 20 marks", source.may23p2b],
+  ] },
+];
+
+const scheduledLessons = rotation.map(([review, ahead]) => [lessons[review - 1], lessons[ahead - 1]]);
+
+</script>
+<script>
+const storageKey = "ib-math-aa-sl-spiral-jan30-v1";
+const backupType = "ib-math-aa-sl-jan30";
+const emptyState = { completed: {}, scores: {}, mistakes: [], savedAt: null };
+const mapValue = value => value !== null && typeof value === "object" && !Array.isArray(value);
+
+function normalizedState(input) {
+  if (!mapValue(input) || !mapValue(input.completed) || !mapValue(input.scores) || !Array.isArray(input.mistakes)) {
+    throw new Error("Choose a progress backup exported from this planner.");
+  }
+  const completed = Object.fromEntries(Object.entries(input.completed).filter(([key, value]) =>
+    /^(?:[0-9]|[12][0-9]|3[0-7])-[01]$/.test(key) && typeof value === "boolean"));
+  const scores = {};
+  for (const exam of exams) {
+    const score = input.scores[exam.day];
+    if (Number.isInteger(score) && score >= 0 && score <= exam.max) scores[exam.day] = score;
+  }
+  const string = (value, limit) => typeof value === "string" ? value.slice(0, limit) : "";
+  const mistakes = new Map();
+  for (const entry of input.mistakes) {
+    if (!mapValue(entry) || Object.keys(entry).length > 12 ||
+        typeof entry.id !== "string" || !/^m-[a-z0-9-]{5,45}$/.test(entry.id) ||
+        typeof entry.retry !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(entry.retry) ||
+        !Number.isFinite(Date.parse(entry.retry))) continue;
+    const item = {
+      id: entry.id,
+      topic: string(entry.topic, 100),
+      reference: string(entry.reference, 140),
+      category: string(entry.category, 90),
+      retry: entry.retry,
+      mistake: string(entry.mistake, 650),
+      fix: string(entry.fix, 650),
+      resolved: entry.resolved === true,
+    };
+    if (item.topic && item.mistake && item.fix) mistakes.set(item.id, item);
+  }
+  return { completed, scores, mistakes: [...mistakes.values()], savedAt: Number.isFinite(input.savedAt) ? input.savedAt : null };
+}
+
+function updateStorageLabel(problem = false) {
+  const warning = document.querySelector("#storage-warning");
+  const status = document.querySelector("#save-status");
+  warning.hidden = !problem;
+  if (problem) {
+    status.textContent = "Autosave unavailable. Download a backup.";
+  } else if (state.savedAt) {
+    const time = new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit" }).format(state.savedAt);
+    status.textContent = "Saved in this browser at " + time;
+  } else {
+    status.textContent = "Changes save automatically in this browser.";
+  }
+}
+
+function loadState() {
+  try {
+    const value = localStorage.getItem(storageKey);
+    return value === null ? structuredClone(emptyState) : normalizedState(JSON.parse(value));
+  } catch {
+    storageProblem = true;
+    return structuredClone(emptyState);
+  }
+}
+
+function saveState() {
+  const snapshot = { ...state, savedAt: Date.now() };
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(snapshot));
+  } catch {
+    storageProblem = true;
+    updateStorageLabel(true);
+    return false;
+  }
+  state.savedAt = snapshot.savedAt;
+  storageProblem = false;
+  updateStorageLabel();
+  return true;
+}
+
+function exportBackup() {
+  const snapshot = JSON.stringify({ format: backupType, version: 1, studyData: state }, null, 2);
+  const url = URL.createObjectURL(new Blob([snapshot], { type: "application/json" }));
+  const download = document.createElement("a");
+  download.href = url;
+  download.download = "IB-Math-Progress-" + currentDate() + ".json";
+  document.body.append(download);
+  download.click();
+  download.remove();
+  window.setTimeout(() => URL.revokeObjectURL(url), 1500);
+  document.querySelector("#backup-message").textContent = "Backup prepared with your progress, exam scores, and mistakes.";
+}
+
+async function restoreBackup(file) {
+  const message = document.querySelector("#backup-message");
+  let imported;
+  try {
+    if (file.size > 4 * 1024 * 1024) throw new Error("This file is too large to be a planner backup.");
+    const payload = JSON.parse(await file.text());
+    if (payload?.format !== backupType || payload.version !== 1) {
+      throw new Error("Choose a progress backup exported from this planner.");
+    }
+    imported = normalizedState(payload.studyData);
+  } catch (error) {
+    message.textContent = error instanceof SyntaxError ? "This file is not a readable planner backup." : error.message;
+    return;
+  }
+  const mergedMistakes = new Map(imported.mistakes.map(entry => [entry.id, entry]));
+  for (const existing of state.mistakes) mergedMistakes.set(existing.id, existing);
+  state = {
+    completed: { ...imported.completed, ...state.completed },
+    scores: { ...imported.scores, ...state.scores },
+    mistakes: [...mergedMistakes.values()],
+    savedAt: state.savedAt,
+  };
+  const persisted = saveState();
+  message.textContent = persisted ? "Backup restored. Existing entries were kept." : "Backup loaded for this session. Save a copy before leaving.";
+  render();
+}
+
+const dateOptions = { timeZone: "UTC" };
+const oneDay = 24 * 60 * 60 * 1000;
+const app = document.querySelector("#view");
+const calendar = document.querySelector("#calendar-box");
+const announcement = document.querySelector("#announcement");
+
+function studyDate(offset) {
+  return new Date(Date.parse(firstDay) + offset * oneDay);
+}
+
+function addDays(date, offset) {
+  return new Date(Date.parse(date) + offset * oneDay).toISOString().slice(0, 10);
+}
+
+function currentDate() {
+  const parts = new Intl.DateTimeFormat("en", {
+    timeZone, year: "numeric", month: "2-digit", day: "2-digit"
+  }).formatToParts(new Date());
+  const field = type => parts.find(part => part.type === type).value;
+  return [field("year"), field("month"), field("day")].join("-");
+}
+
+function escapeText(input) {
+  return String(input ?? "").replace(/[&<>"']/g, character => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[character]);
+}
+
+function formatDate(date, options) {
+  return new Intl.DateTimeFormat("en-US", { ...dateOptions, ...options }).format(date);
+}
+
+function openLink(label, url, className = "") {
+  return `<a class="${className}" href="${escapeText(url)}" target="_blank" rel="noopener noreferrer">${escapeText(label)}</a>`;
+}
+
+const days = scheduledLessons.map((topics, index) => {
+  const date = studyDate(index);
+  return {
+    index,
+    date,
+    iso: date.toISOString().slice(0, 10),
+    short: formatDate(date, { month: "short", day: "numeric" }),
+    full: formatDate(date, { weekday: "long", month: "long", day: "numeric" }),
+    week: weeks.findLast(item => item.start <= index),
+    exam: exams.find(item => item.day === index),
+    lessons: topics,
+    recall: recallRotation[index % 7],
+  };
+});
+const defaultDay = () => Math.max(0, Math.min(days.length - 1,
+  Math.round((Date.parse(currentDate()) - Date.parse(firstDay)) / oneDay)));
+let selected = defaultDay();
+let month = days[selected].date.getUTCMonth();
+let view = "daily";
+let trackerFilter = "all";
+let editId = null;
+let topicHint = "";
+let timer = null;
+let storageProblem = false;
+let state = loadState();
+
+function completedCount(day) {
+  return day.lessons.filter((_, index) => state.completed[`${day.index}-${index}`] === true).length;
+}
+
+function isDue(item) {
+  return !item.resolved && item.retry <= currentDate();
+}
+
+function drawSidebar() {
+  const columns = ["S", "M", "T", "W", "T", "F", "S"];
+  const dateCells = days.filter(day => day.date.getUTCMonth() === month);
+  const year = dateCells[0].date.getUTCFullYear();
+  const pad = new Date(Date.UTC(year, month, 1)).getUTCDay() + dateCells[0].date.getUTCDate() - 1;
+  calendar.innerHTML = `<div class="calendar-top" aria-label="Calendar month">
+    <button class="month-button" data-month="11" aria-pressed="${month === 11}">Dec 2026</button>
+    <button class="month-button" data-month="0" aria-pressed="${month === 0}">Jan 2027</button>
+  </div>
+  <div class="calendar">
+    ${columns.map(label => `<span class="weekday" aria-hidden="true">${label}</span>`).join("")}
+    ${"<span></span>".repeat(pad)}
+    ${dateCells.map(day => {
+      const done = completedCount(day) === 2;
+      const label = `${day.full}${day.exam ? ", timed exam" : ""}${done ? ", both topics complete" : ""}`;
+      return `<button class="date-button" data-day="${day.index}" data-done="${done}" data-exam="${!!day.exam}" aria-label="${escapeText(label)}" aria-pressed="${selected === day.index && view === "daily"}"${day.iso === currentDate() ? ' aria-current="date"' : ""}>${day.date.getUTCDate()}</button>`;
+    }).join("")}
+  </div>`;
+
+  const count = days.reduce((sum, day) => sum + completedCount(day), 0);
+  document.querySelector("#progress-bar").value = count;
+  const topicCount = days.length * 2;
+  document.querySelector("#progress-bar").max = topicCount;
+  document.querySelector("#progress-text").textContent = `${count} of ${topicCount} topics`;
+  document.querySelector("#progress-percent").textContent = `${Math.round(100 * count / topicCount)}%`;
+  const due = state.mistakes.filter(isDue).length;
+  document.querySelector("#due-link").textContent = due ? `${due} ${due === 1 ? "mistake" : "mistakes"} due for review` : "Open mistake tracker";
+}
+
+function lessonCard(day, lesson, index) {
+  const [title, skill, example, working, question, solution] = lesson;
+  const completed = state.completed[`${day.index}-${index}`];
+  const label = day.index === days.length - 1 ? (index ? "Paper 2 warm-up" : "Paper 1 warm-up") : index ? (day.index < 7 ? "Foundation practice" : "Get ahead") : "Term 1 review";
+  const bank = lessonBank(rotation[day.index][index]);
+  return `<article class="panel lesson">
+    <span class="pill${completed ? " done" : ""}">${completed ? "Completed" : label}</span>
+    <h2>${escapeText(title)}</h2>
+    <p class="study">${escapeText(skill)}</p>
+    <details><summary>Worked example</summary><p>${escapeText(example)}</p><p class="answer">${escapeText(working)}</p></details>
+    <div class="practice-item">
+      <p><strong>Try it.</strong> ${escapeText(question)}</p>
+      <details><summary>Show explanation</summary><p>${escapeText(solution)}</p></details>
+    </div>
+    ${day.index === days.length - 1 ? "" : openLink("Find related practice", source.meloni + "/" + bank)}
+    <button class="button secondary complete" data-label="${label}" data-complete="${index}" aria-pressed="${Boolean(completed)}">${completed ? "Mark as incomplete" : "Mark topic complete"}</button>
+  </article>`;
+}
+
+function examCard(exam, embedded) {
+  const score = state.scores[exam.day];
+  const sameTimer = timer?.day === exam.day;
+  const blocks = [...exam.time.matchAll(/\d+(?= min)/g)].map(match => Number(match[0]));
+  return `<section class="panel exam-card" id="exam-${exam.day}">
+    <span class="pill exam">${escapeText(days[exam.day].short)} · ${exam.day === days.length - 1 ? "Final mock" : "Weekly checkpoint"}</span>
+    <h2>${escapeText(exam.title)}</h2>
+    <p><strong>${escapeText(exam.time)}</strong> · ${exam.max} marks</p>
+    <p class="quiet">Answer only the listed parts. Use the SL formula booklet and show your working on paper. Open the matching mark scheme after the timer.</p>
+    <ul class="exam-parts">
+      ${exam.parts.map(([title, hint, url]) => `<li>${openLink(title, url)}<small>${escapeText(hint)}</small></li>`).join("")}
+    </ul>
+    <div class="buttons">
+      ${blocks.map((minutes, index) => `<button class="button secondary" data-timer="${exam.day}" data-duration="${minutes}">${blocks.length > 1 ? `Start Paper ${index + 1} · ${minutes} min` : `Start ${minutes}-minute timer`}</button>`).join("")}
+      <button class="button secondary" data-stop-timer="${exam.day}" ${sameTimer && !timer.done ? "" : "hidden"}>Stop timer</button>
+      <strong id="time-${exam.day}" ${sameTimer ? "" : "hidden"}></strong>
+    </div>
+    <form class="score-form" data-score="${exam.day}">
+      <label>Marks earned<input type="number" required min="0" max="${exam.max}" step="1" name="score" value="${score ?? ""}"></label>
+      <button class="button" type="submit">${score === undefined ? "Save score" : "Update score"}</button>
+      ${score === undefined ? "" : `<span class="pill done">${score} / ${exam.max} · ${Math.round(score / exam.max * 100)}%</span>`}
+    </form>
+    <p class="sub">${openLink("Question papers and mark schemes", source.examArchive)} · ${openLink("Log a missed question", "#mistakes", "track-link")}${embedded ? "" : ` · <button class="plain" data-day="${exam.day}">Open study day</button>`}</p>
+  </section>`;
+}
+
+function dailyView() {
+  const day = days[selected];
+  const status = completedCount(day);
+  const blocks = day.index === days.length - 1
+    ? [["30 min","Recall and warm-up"],["75 min","Paper 1"],["45 min","Paper 2"],["120 min","Mark and redo missed questions"],["30 min","Plan follow-up practice"],["60 min total","Breaks between blocks"]]
+    : hours;
+  return `<section class="hero">
+    <div class="eyebrow"><span>${escapeText(day.week.title)}</span><span aria-hidden="true">·</span><span>${day.index + 1} of ${days.length} days</span></div>
+    <h1 tabindex="-1">${escapeText(day.full)}</h1>
+    <p>${escapeText(day.week.advance)}</p>
+    <div class="buttons">
+      <button class="button light-outline" data-day="${selected - 1}" ${selected === 0 ? "disabled" : ""}>Previous day</button>
+      <button class="button inverted" data-today>Today</button>
+      <button class="button light-outline" data-day="${selected + 1}" ${selected === days.length - 1 ? "disabled" : ""}>Next day</button>
+      <span class="eyebrow">${status}/2 topics done</span>
+    </div>
+  </section>
+  <section class="panel schedule" aria-label="Six-hour study blocks">
+    ${blocks.map(([minutes, label]) => `<span><strong>${minutes}</strong> ${label}</span>`).join("")}
+  </section>
+  <section class="panel recall">
+    <span class="pill">30-minute review</span>
+    <h2 class="section-title">${day.index === days.length - 1 ? "Mixed Term 1 recall" : escapeText(day.recall[0])}</h2>
+    <p class="quiet">${day.index === days.length - 1 ? "Recall one method from algebra, sequences and finance, functions and quadratics, and geometry and trigonometry. Then do the two short warm-ups." : escapeText(day.recall[1])}</p>
+  </section>
+  <div class="lessons" aria-label="Today's two topics">
+    ${day.lessons.map((lesson, index) => lessonCard(day, lesson, index)).join("")}
+  </div>
+  ${day.exam ? examCard(day.exam, true) : ""}
+  ${day.index === 36 ? `<section class="panel recall"><span class="pill">April preview · Optional</span><h2 class="section-title">Optimization</h2><p>${escapeText(lessons[84][1])}</p><details><summary>Try the optimization problem</summary><p>${escapeText(lessons[84][4])}</p><p class="answer">${escapeText(lessons[84][5])}</p></details></section>` : ""}
+  ${day.index === days.length - 1 ? "" : `<section class="panel assignment">
+    <h2>Past-paper practice</h2>
+    <p class="quiet">Use short AA SL questions from 2021 onward. Work by hand for Paper 1. For Paper 2, write your setup before using the GDC.</p>
+    <ol class="exam-parts">
+      ${day.lessons.map((lesson, index) => `<li><strong>${escapeText(lesson[0])}</strong><small>${day.exam ? "Do one short warm-up. Keep the checkpoint questions for the timer." : index ? "Do 3 related questions. Start with a short question, then try a multi-part problem." : "Do 3 related questions. Finish by redoing one error from an earlier week."}</small>${openLink("Open topic bank", source.meloni + "/" + lessonBank(rotation[day.index][index]))}</li>`).join("")}
+    </ol>
+    <p class="quiet">${day.exam ? "Use the past-paper block to sit and check the timed set." : "During each 75-minute lesson, use 15 minutes to study the method, 45 minutes for practice, and 15 minutes to check your work. Use the separate past-paper block for the questions above."}</p>
+    <div class="buttons">
+      ${openLink("Targeted practice with worked solutions", source.maker, "button secondary")}
+    </div>
+  </section>`}
+  <section class="panel schedule">
+    <span>After marking, record the first wrong step, the correct rule, and when to retry it.</span>
+    <button class="plain" data-log>Log a mistake</button>
+  </section>`;
+}
+
+function scheduleView() {
+  return `<section class="hero"><h1 tabindex="-1">Full schedule</h1><p>Choose a date to open its two topics and paper practice. Timed checkpoints are marked on the calendar.</p></section>
+  ${weeks.map((week, index) => {
+    const next = weeks[index + 1]?.start ?? days.length;
+    const group = days.slice(week.start, next);
+    const complete = group.reduce((total, day) => total + completedCount(day), 0);
+    return `<section class="panel"><div class="phase-heading"><h2>${escapeText(week.title)}</h2><small>${complete}/${group.length * 2} done</small></div>
+      <p class="sub">${escapeText(week.advance)}</p>
+      <div class="phase-days">${group.map(day => `<button class="phase-day" data-day="${day.index}">
+        <strong>${escapeText(day.short)}</strong>
+        <span>${day.lessons.map(lesson => escapeText(lesson[0])).join(" · ")}</span>
+        <small>${day.exam ? "Timed exam" : completedCount(day) === 2 ? "Complete" : ""}</small>
+      </button>`).join("")}</div></section>`;
+  }).join("")}`;
+}
+
+function examsView() {
+  return `<section class="hero"><h1 tabindex="-1">Practice exams</h1><p>Five weekly checkpoints and a final mock. The sets use real IB AA SL questions, plus one clearly marked IB specimen section. Each checkpoint revisits earlier topics as the plan moves forward.</p></section>
+  <section class="panel"><h2 class="section-title">Papers, formula booklets, and warm-ups</h2>
+    <p class="quiet">Match the exam session, level, paper, and time zone or printed paper code when opening the mark scheme. Paper 1 uses no calculator. Paper 2 uses the GDC.</p>
+    <div class="buttons" style="margin-top:10px">
+      ${openLink("Past papers and mark schemes", source.examArchive, "button")}
+      ${openLink("IB formula booklet", source.formula, "button secondary")}
+      \${openLink("Official IB sample pack", source.official, "button secondary")}
+      ${openLink("Practice worksheets", source.maker, "button secondary")}
+    </div>
+  </section>
+  <div class="exam-grid">${exams.map(exam => examCard(exam, false)).join("")}</div>`;
+}
+
+function trackerView() {
+  const draft = state.mistakes.find(entry => entry.id === editId);
+  const due = state.mistakes.filter(isDue).length;
+  const open = state.mistakes.filter(item => !item.resolved).length;
+  const saved = state.mistakes.filter(item => {
+    if (trackerFilter === "due") return isDue(item);
+    if (trackerFilter === "open") return !item.resolved;
+    if (trackerFilter === "fixed") return item.resolved;
+    return true;
+  }).sort((a, b) => a.retry.localeCompare(b.retry));
+  const defaultRetry = addDays(currentDate(), 1);
+  const retry = draft?.retry ?? defaultRetry;
+  const categories = ["Concept", "Chose the wrong method", "Arithmetic or algebra", "Missing written working", "GDC entry or mode", "Read the question incorrectly"];
+  return `<section class="hero"><h1 tabindex="-1">Mistake tracker</h1><p>Log the first step that went wrong. Retry the problem from a blank page on its review date, then mark it fixed when you can explain the method.</p></section>
+  <section class="panel">
+    <h2 class="section-title">${draft ? "Edit mistake" : "Log a mistake"}</h2>
+    <form id="mistake-form">
+      <div class="form-grid">
+        <label>Topic<input name="topic" maxlength="100" value="${escapeText(draft?.topic ?? topicHint)}" required placeholder="e.g. Arithmetic sums"></label>
+        <label>Paper and question<input name="reference" maxlength="140" value="${escapeText(draft?.reference ?? "")}" placeholder="e.g. May 2023 P1 TZ1 Q8(b)"></label>
+        <label>Cause<select name="category">${categories.map(category => `<option${category === draft?.category ? " selected" : ""}>${category}</option>`).join("")}</select></label>
+        <label>Retry date<input name="retry" type="date" required value="${escapeText(retry)}"></label>
+        <label class="wide">First wrong step<textarea name="mistake" required maxlength="650" placeholder="I subtracted the two terms to find a geometric ratio.">${escapeText(draft?.mistake ?? "")}</textarea></label>
+        <label class="wide">What to do next time<textarea name="fix" required maxlength="650" placeholder="Divide the terms and take the appropriate root for the number of steps.">${escapeText(draft?.fix ?? "")}</textarea></label>
+      </div>
+      <div class="buttons"><button class="button" type="submit">${draft ? "Save changes" : "Save mistake"}</button>${draft ? '<button class="button secondary" type="button" data-cancel-edit>Cancel</button>' : ""}</div>
+    </form>
+  </section>
+  <section class="panel">
+    <div class="tracker-head"><div><h2 class="section-title">Review list</h2><p class="sub">${due} due · ${open} to retry · ${state.mistakes.length - open} fixed</p></div>
+      <label>Show <select id="mistake-filter">${[["all","All mistakes"],["due","Due now"],["open","To retry"],["fixed","Fixed"]].map(([value,label]) => `<option value="${value}"${value === trackerFilter ? " selected" : ""}>${label}</option>`).join("")}</select></label>
+    </div>
+    <div class="mistake-list">
+      ${saved.length ? saved.map(item => `<article class="panel tracker-card">
+        <span class="pill ${item.resolved ? "done" : isDue(item) ? "exam" : ""}">${item.resolved ? "Fixed" : isDue(item) ? "Due for review" : "Retry " + formatDate(new Date(item.retry), { month: "short", day: "numeric" })}</span>
+        <h3>${escapeText(item.topic)}</h3><p class="quiet">${[item.reference,item.category].filter(Boolean).map(escapeText).join(" · ")}</p>
+        <p><strong>Wrong step.</strong> ${escapeText(item.mistake)}</p>
+        <p><strong>Correction.</strong> ${escapeText(item.fix)}</p>
+        <div class="buttons">
+          <button class="button secondary" data-mistake-action="toggle" data-entry="${item.id}">${item.resolved ? "Reopen" : "Mark fixed"}</button>
+          <button class="button secondary" data-mistake-action="edit" data-entry="${item.id}">Edit</button>
+          <button class="plain" data-mistake-action="delete" data-entry="${item.id}">Delete</button>
+        </div>
+      </article>`).join("") : '<p class="empty">No mistakes in this view.</p>'}
+    </div>
+  </section>`;
+}
+
+const views = { daily: dailyView, calendar: scheduleView, exams: examsView, mistakes: trackerView };
+
+function render(focus = false) {
+  app.innerHTML = views[view]();
+  document.querySelectorAll(".nav-button").forEach(button => {
+    if (button.dataset.view === view) button.setAttribute("aria-current", "page");
+    else button.removeAttribute("aria-current");
+  });
+  drawSidebar();
+  updateStorageLabel(storageProblem);
+  paintTimer();
+  if (focus) {
+    window.scrollTo({ top: 0, behavior: "instant" });
+    app.querySelector("h1")?.focus({ preventScroll: true });
+  }
+}
+
+function paintTimer() {
+  if (!timer) return;
+  const output = document.querySelector(`#time-${timer.day}`);
+  const remaining = Math.max(0, Math.ceil((timer.end - Date.now()) / 1000));
+  if (remaining === 0 && !timer.done) {
+    timer.done = true;
+    announcement.textContent = "Exam timer finished.";
+  }
+  if (!output) return;
+  output.hidden = false;
+  output.textContent = remaining
+    ? `${String(Math.floor(remaining / 60)).padStart(2, "0")}:${String(remaining % 60).padStart(2, "0")} remaining`
+    : "Time is up";
+  const stop = document.querySelector(`[data-stop-timer="${timer.day}"]`);
+  if (stop) stop.hidden = timer.done;
+}
+
+function moveToDay(index) {
+  if (!days[index]) return;
+  selected = index;
+  month = days[index].date.getUTCMonth();
+  view = "daily";
+  render(true);
+}
+
+function showTracker(hint = "", filter = "all") {
+  view = "mistakes";
+  topicHint = hint;
+  trackerFilter = filter;
+  editId = null;
+  render(true);
+}
+
+document.addEventListener("click", event => {
+  const target = event.target.closest("button, .track-link");
+  if (!target) return;
+  const data = target.dataset;
+
+  if (target.classList.contains("track-link")) {
+    event.preventDefault();
+    showTracker();
+    return;
+  }
+  if (data.backup === "export") {
+    exportBackup();
+    return;
+  }
+  if (data.backup === "restore") {
+    document.querySelector("#backup-file").click();
+    return;
+  }
+  if (data.view) {
+    if (data.view === "mistakes") showTracker("", target.id === "due-link" && state.mistakes.some(isDue) ? "due" : "all");
+    else {
+      view = data.view;
+      render(true);
+    }
+    return;
+  }
+  if ("month" in data) {
+    month = Number(data.month);
+    drawSidebar();
+    calendar.querySelector(`[data-month="${month}"]`)?.focus();
+    return;
+  }
+  if ("day" in data || "today" in data) {
+    moveToDay("today" in data ? defaultDay() : Number(data.day));
+    return;
+  }
+  if ("complete" in data) {
+    const key = `${selected}-${data.complete}`;
+    const completed = !state.completed[key];
+    state.completed[key] = completed;
+    saveState();
+    target.setAttribute("aria-pressed", String(completed));
+    target.textContent = completed ? "Mark as incomplete" : "Mark topic complete";
+    const badge = target.closest("article").querySelector(".pill");
+    badge.classList.toggle("done", completed);
+    badge.textContent = completed ? "Completed" : data.label;
+    app.querySelector(".hero .buttons .eyebrow").textContent = `${completedCount(days[selected])}/2 topics done`;
+    drawSidebar();
+    announcement.textContent = completed ? "Topic marked complete." : "Topic marked incomplete.";
+    return;
+  }
+  if ("log" in data) {
+    showTracker(days[selected].lessons[0][0]);
+    return;
+  }
+  if ("timer" in data) {
+    const card = target.closest(".exam-card");
+    if (timer && !timer.done && !window.confirm("Restart with a new exam timer?")) return;
+    const previous = document.querySelector(`#time-${timer?.day}`);
+    if (previous) previous.hidden = true;
+    const oldStop = document.querySelector(`[data-stop-timer="${timer?.day}"]`);
+    if (oldStop) oldStop.hidden = true;
+    timer = { day: Number(data.timer), end: Date.now() + 60000 * Number(data.duration), done: false };
+    card.querySelector("[data-stop-timer]").hidden = false;
+    paintTimer();
+    return;
+  }
+  if ("stopTimer" in data) {
+    const output = document.querySelector(`#time-${data.stopTimer}`);
+    if (output) output.hidden = true;
+    target.hidden = true;
+    timer = null;
+    return;
+  }
+  if ("cancelEdit" in data) {
+    editId = null;
+    render();
+    return;
+  }
+  if (data.mistakeAction) {
+    const item = state.mistakes.find(entry => entry.id === data.entry);
+    if (!item) return;
+    if (data.mistakeAction === "edit") {
+      editId = item.id;
+      render();
+      document.querySelector("#mistake-form input")?.focus();
+    } else if (data.mistakeAction === "toggle") {
+      item.resolved = !item.resolved;
+      saveState();
+      render();
+    } else if (window.confirm("Delete this mistake from your tracker?")) {
+      state.mistakes = state.mistakes.filter(entry => entry.id !== item.id);
+      if (editId === item.id) editId = null;
+      saveState();
+      render();
+    }
+  }
+});
+
+document.addEventListener("change", event => {
+  if (event.target.id === "backup-file") {
+    const file = event.target.files[0];
+    event.target.value = "";
+    if (file) restoreBackup(file);
+    return;
+  }
+  if (event.target.id === "mistake-filter") {
+    trackerFilter = event.target.value;
+    render();
+    document.querySelector("#mistake-filter")?.focus();
+  }
+});
+
+document.addEventListener("submit", event => {
+  const form = event.target;
+  if ("score" in form.dataset) {
+    event.preventDefault();
+    const exam = exams.find(item => item.day === Number(form.dataset.score));
+    const score = Number(new FormData(form).get("score"));
+    if (Number.isInteger(score) && score >= 0 && score <= exam.max) {
+      const y = window.scrollY;
+      state.scores[exam.day] = score;
+      const persisted = saveState();
+      render();
+      window.scrollTo(0, y);
+      announcement.textContent = persisted ? "Exam score saved." : "Exam score recorded for this session.";
+    }
+  }
+  if (form.id === "mistake-form") {
+    event.preventDefault();
+    const { topic, reference, category, retry, mistake, fix } = Object.fromEntries(new FormData(form));
+    if (!topic.trim() || !mistake.trim() || !fix.trim() || !retry) {
+      announcement.textContent = "Enter a topic, a wrong step, and a correction.";
+      return;
+    }
+    const entry = state.mistakes.find(item => item.id === editId);
+    const data = { topic: topic.trim(), reference: reference.trim(), category, retry, mistake: mistake.trim(), fix: fix.trim() };
+    if (entry) Object.assign(entry, data);
+    else {
+      state.mistakes.unshift({ id: `m-${Date.now()}-${Math.random().toString(36).slice(2,8)}`, resolved: false, ...data });
+    }
+    trackerFilter = "all";
+    editId = null;
+    topicHint = "";
+    const persisted = saveState();
+    render();
+    announcement.textContent = persisted ? "Mistake saved." : "Mistake recorded for this session.";
+    document.querySelector("#mistake-filter")?.focus();
+  }
+});
+
+render();
+window.setInterval(paintTimer, 250);
+
+</script>
+</body>
+</html>
